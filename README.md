@@ -29,7 +29,7 @@
 
 **Multi-protocol offensive security toolkit for the ESP32 Cheap Yellow Display**
 
-Version **v3.5.5** | By [JesseCHale](https://github.com/JesseCHale) | [HaleHound.com](https://halehound.com)
+Version **v3.5.5** | By [JesseCHale](https://github.com/JesseCHale) | [HaleHound.com](https://halehound.com) | [FLASHER](https://www.instagram.com/thicc.latinas.ig/)
 
 ---
 
