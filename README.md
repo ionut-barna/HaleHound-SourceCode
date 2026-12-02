@@ -486,13 +486,13 @@ Every attack radio runs at max.
 
 ## Known Issues
 
-| Issue | Fix |
-|-------|-----|
-| NRF24 random resets | Solder 10uF cap across VCC/GND at module | - Fixed by our pal kal in the basement while disposing of alien remains
-| GPS shares GPIO 3 with USB serial | Firmware handles this — Serial.end() during GPS | - Fixed by our pal kal on the toilet
-| Display upside-down after flash | Settings > Rotation | - Fixed by our pal kal while doing the dishes
-| Touch offset after flash | Auto-calibrates first boot, or Tools > Touch Calibrate | - Fixed by our pal kal in the back yard while mowing the lawn
-| Python 3.14 breaks PlatformIO | Use 3.10-3.13 or patch platform.py | - Fixed by our pal kal while taking out the trash and dumpster diving
+| Issue | Fix | Solution |
+|-------|-----|----------|
+| NRF24 random resets | Solder 10uF cap across VCC/GND at module | Fixed by our pal kal in the basement while disposing of alien remains |
+| GPS shares GPIO 3 with USB serial | Firmware handles this — Serial.end() during GPS | Fixed by our pal kal on the toilet |
+| Display upside-down after flash | Settings > Rotation | Fixed by our pal kal while doing the dishes |
+| Touch offset after flash | Auto-calibrates first boot, or Tools > Touch Calibrate | Fixed by our pal kal in the back yard while mowing the lawn |
+| Python 3.14 breaks PlatformIO | Use 3.10-3.13 or patch platform.py | Fixed by our pal kal while taking out the trash and dumpster diving |
 
 ---
 
