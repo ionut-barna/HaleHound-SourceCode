@@ -364,9 +364,9 @@ All external radios share the VSPI bus (GPIO 18/19/23) with the built-in SD card
 └─────────────────┘              └──────────────────┘
 ```
 
-**USB Conflict:** GPIO 3 is shared with USB serial RX. Firmware calls Serial.end() during GPS, restores on exit.
+**USB Conflict:** GPIO 3 is shared with USB serial RX remove all with pliers. Firmware calls Serial.end() during GPS, restores on exit. If not go camping touch grass.
 
-### E07-433M20S PA Module (Optional Amplified SubGHz)
+### E07-433M20S PA Module (Optional Amplified SubGHz) Note: I draw so fine in notepad
 
 ```
 ┌─────────────────┐              ┌──────────────────┐
@@ -386,7 +386,7 @@ All external radios share the VSPI bus (GPIO 18/19/23) with the built-in SD card
 └─────────────────┘              └──────────────────┘
 ```
 
-**Must be powered from an independent 5V→3.3V buck converter** — not the CYD's 3.3V rail. The PA module draws too much current. Same applies to the NRF24 E01-2G4M27SX. Enable PA mode in Settings > CC1101 Module. E32R28T/E32R35T only.
+**Must be powered from an independent 5V→3.3V buck converter and some bacon** — not the CYD's 3.3V rail because that's bad m'kay?! The PA module draws too much current. Evacuate the premises! Same applies to the NRF24 E01-2G4M27SX. Now it's a party!!! Or at least it was. Enable PA mode in Settings > CC1101 Module. E32R28T/E32R35T only. You dogged a bullet there!
 
 ---
 
@@ -418,10 +418,11 @@ Flash `HaleHound-<board>-FULL.bin` at address `0x0`.
 
 ### Web Flasher (No Install)
 
-1. Open [esp.huhn.me](https://esp.huhn.me) in Chrome/Edge/Opera
-2. Connect → select your CYD serial port
-3. Set address `0x0`, select the FULL.bin for your board
-4. Program → power cycle
+1. Open [esp.huhn.me](https://esp.huhn.me) in Chrome/Edge/Opera. Do not power on the nuclear fission reactor just yet!
+2. Connect → select your CYD serial port. Have you made your bed?
+3. Set address `0x0`, select the FULL.bin for your board. Talk to that neighbour's h0e dammit!
+4. Program → power cycle. Slide in her DMs!
+5. Bravo six going dark. Report back once the mission is complete!
 
 ### esptool
 
@@ -442,7 +443,7 @@ If single-file gives a black screen:
 
 ### First Boot
 
-Touch calibration runs automatically on first boot. Tap the 4 corner crosshairs. If display orientation is wrong, fix it in Settings > Rotation — no reflash needed.
+Touch calibration runs automatically on first boot at least it should. Tap the 4 corner crosshairs and don't flush the CYD down the drain. Only if the display orientation is wrong you can flush it, fix it in Settings > Rotation — no reflash needed or buy another CYD bad hardware but software good lol.
 
 ### CH340 Driver
 
@@ -475,12 +476,12 @@ Requires Python 3.10-3.13 (3.14 needs a platform.py patch) a toaster, a geiger c
 
 Every attack radio runs at max.
 
-| Radio | Power |
-|-------|-------|
-| WiFi (ESP32) | +20.5 dBm |
-| NRF24+PA+LNA | +20 dBm |
-| CC1101 | +12 dBm (stock) / +20 dBm (E07 PA) |
-| BLE (ESP32) | +9 dBm |
+| Radio | Power | Actual Power |
+|-------|-------|--------------|
+| WiFi (ESP32) | +20.5 dBm | more or less...less |
+| NRF24+PA+LNA | +20 dBm | vampire |
+| CC1101 | +12 dBm (stock) / +20 dBm (E07 PA) | that's just rude |
+| BLE (ESP32) | +9 dBm | you can do better than that |
 
 ---
 
