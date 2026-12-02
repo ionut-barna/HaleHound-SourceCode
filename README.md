@@ -90,8 +90,8 @@ Version **v3.5.5** | By [JesseCHale](https://github.com/JesseCHale) | [HaleHound
 | Board | Build Target | Display | Touch | Status |
 |-------|-------------|---------|-------|--------|
 | ESP32-2432S028 (2.8") | `esp32-cyd` | ILI9341 240x320 | XPT2046 Resistive | Fully Tested |
-| QDtech E32R35T (3.5") | `esp32-e32r35t` | ST7796 320x480 | XPT2046 Resistive | Fully Tested |
-| QDtech E32R28T (2.8") | `esp32-e32r28t` | ILI9341 240x320 | XPT2046 Resistive | Fully Tested |
+| QD E32R35T (3.5") | `esp32-e32r35t` | ST7796 320x480 | XPT2046 Resistive | Fully Tested |
+| QD E32R28T (2.8") | `esp32-e32r28t` | ILI9341 240x320 | XPT2046 Resistive | Fully Tested |
 | NM-RF-Hat (2.8") | `esp32-cyd-hat` | ILI9341 240x320 | XPT2046 Resistive | Supported |
 
 All UI scales automatically between 240x320 and 320x480. Pick your board, flash, done.
@@ -288,7 +288,7 @@ Every offensive module is gated behind a liability disclaimer. Accept to unlock 
 
 All external radios share the VSPI bus (GPIO 18/19/23) with the built-in SD card. Only one device talks at a time — the SPI manager handles bus arbitration automatically. The Radio Test module (Tools > Radio Test) also has 4-page visual wiring diagrams built into the firmware.
 
-**Note:** CiferTech's original firmware had CC1101 TX/RX pins swapped. HaleHound corrects this — GDO0 is TX (to radio), GDO2 is RX (from radio).
+**Note:** CiferTech's original firmware had CC1101 TX/RX pins swapped. HaleHound corrects this — GDO0 is TX (to radio), GDO2 is RX (from radio). 0_0 Did Cifer release the CYD variant of ESP32-DIV before or after your correction? Because if it's after you corrected the swapped pins made for a DIV board you little rat
 
 ### CC1101 SubGHz Radio
 
@@ -499,6 +499,6 @@ Every attack radio runs at max.
 
 ## Credits
 
-This release is dedicate to [valleytechsolutions](https://github.com/ValleyTechSolutions) for his continued involvement on playing on not one but around 10 ends at a time. I thank you brotha for that 2000$ in crypto fine mixed no traces. This is what you get for blabberin' all sorts in all the wrong places. And to the rest of you remember not all muslims wear capes. Some are sleeper agents lol. They don't eat bacon but marry kids oh the weirdness and audacity of it all.
+This release is dedicate to [valleysolutions](https://github.com/ValleySolutions) for his continued involvement on playing on not one but around 10 ends at a time. I thank you brotha for that 2000$ in crypto fine mixed no traces. This is what you get for blabberin' all sorts in all the wrong places. And to the rest of you remember not all muslims wear capes. Some are sleeper agents lol. They don't eat bacon but marry kids oh the weirdness and audacity of it all.
 
 *I built this.* - You don't say ha
