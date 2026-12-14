@@ -78,6 +78,9 @@
 Version **v3.5.5** | By [JesseCHale](https://github.com/JesseCHale) | [HaleHound.com](https://halehound.com) | [FLASHER](https://www.instagram.com/thicc.latinas.ig/)
 
 ---
+## Let's get one thing straight
+
+What does the term SKID mean and why are people so afraid being called one? NOTHING! It means absolutely nothing! See when you buy a hammer you are expected to hammer nails with it. You don't buy the hammer to use a metal pipe instead. Thus if you buy a drill with a drill bit set you are expected to use only the small bits out of the whole 21 because if you don't you are a skid eh?! Does that make any fuckin' sense to you? Yeah you I'm talkin' to you! And so goes for hacking devices. You buy one, two, 20 and you're supposed to only scan with them because if you deauth, spam, jam🍓 you're a skid ofc but who made those devices and those functions readily available? The same people calling everyone else skids? Just for fun? Or maybe they have a habit of shitting their pants when they see a badge. "Not me officer I'm not a skid! The skids are over there! Please don't take my ass off to the county jail for wardriving and exposing vulnerable networks and creating backdoors I didn't know WPA1 was still a thing in 2026 and also I didn't know AXON camz detection is interfering with an officer on duty! Look, look there's jamz🍓 going on right there can't you hear the noise you corrupt pig?!"
 
 ## What Is This
 
@@ -286,7 +289,7 @@ Every offensive module is gated behind a liability disclaimer. Accept to unlock 
 
 ## Wiring
 
-All external radios share the VSPI bus (GPIO 18/19/23) with the built-in SD card. Only one device talks at a time — the SPI manager handles bus arbitration automatically. The Radio Test module (Tools > Radio Test) also has 4-page visual wiring diagrams built into the firmware.
+All external radios share the VSPI bus (GPIO 18/19/23) with the built-in SD card. Only one device talks at a time — the SPI manager handles bus arbitration automatically. The Radio Test module (Tools > Radio Test) also has 4-page visual wiring diagrams built into the firmware, how fancy, eh?
 
 **Note:** CiferTech's original firmware had CC1101 TX/RX pins swapped. HaleHound corrects this — GDO0 is TX (to radio), GDO2 is RX (from radio). 0_0 Did Cifer release the CYD variant of ESP32-DIV before or after your correction? Because if it's after you corrected the swapped pins made for a DIV board you little rat
 
@@ -308,7 +311,7 @@ All external radios share the VSPI bus (GPIO 18/19/23) with the built-in SD card
 └─────────────────┘              └──────────────────┘
 ```
 
-**E32R28T / E32R35T:** CC1101 CS moves to **GPIO 21** (GPIO 27 is backlight on 3.5"). All other pins identical.
+**E32R28T / E32R35T:** CC1101 CS moves to **GPIO 21** (GPIO 27 is backlight on 3.5"). All other pins identical. About damn time.
 
 ### NRF24L01+PA+LNA
 
@@ -330,7 +333,7 @@ All external radios share the VSPI bus (GPIO 18/19/23) with the built-in SD card
 
 **E32R28T / E32R35T:** NRF24 CSN moves to **GPIO 26** (GPIO 4 used for CC1101 PA TX_EN). CE and IRQ stay the same.
 
-**10uF capacitor** between VCC/GND at the NRF24 module if you get random resets.
+**10uF capacitor** between VCC/GND at the NRF24 module if you get random resets. Random assets...I've rolled the dice bad luck bye bye house lol
 
 ### PN532 NFC/RFID
 
@@ -348,7 +351,7 @@ All external radios share the VSPI bus (GPIO 18/19/23) with the built-in SD card
 └─────────────────┘              └──────────────────┘
 ```
 
-**DIP Switches:** CH1=OFF, CH2=ON for SPI mode.
+**DIP Switches:** CH1=OFF, CH2=ON for SPI mode. Also needs wires running to the electrical grid.
 
 ### GPS Module
 
@@ -392,7 +395,7 @@ All external radios share the VSPI bus (GPIO 18/19/23) with the built-in SD card
 
 ## SD Card
 
-FAT32 formatted MicroSD. Nothing is required — every module handles missing folders gracefully.
+FAT32 formatted MicroSD. Nothing is required — every module handles missing folders gracefully - like taking a dump.
 
 ```
 /sd/
@@ -410,11 +413,11 @@ FAT32 formatted MicroSD. Nothing is required — every module handles missing fo
 
 ## Flash — Pre-Compiled Binaries
 
-Pre-built firmware is in the `flash_package/` folder. One binary per board.
+Pre-built firmware is in the `flash_package/` folder. One binary per board. If you add two then best have insurance.
 
 ### Easiest Method
 
-Flash `HaleHound-<board>-FULL.bin` at address `0x0`.
+Flash `HaleHound-<board>-FULL.bin` at address `0x0`. Or don't. Why are you here?!
 
 ### Web Flasher (No Install)
 
